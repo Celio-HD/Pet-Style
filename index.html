@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="src/output.css" rel="stylesheet">
+    <title>Pet&Style</title>
+</head>
+
+<body>
+    <nav class="flex items-center justify-center p-4 shadow-xl">
+
+        <img src="img/logo.png" alt="Pet&Style" class="hidden md:block w-20 lg:w-24 absolute left-4">
+
+        <ul class="flex gap-4">
+            <li><a class="inline-block text-black hover:text-sky-500 transition px-2 py-1 rounded"
+                    href="#produtos">Produtos</a></li>
+            <li><a class="inline-block text-black hover:text-sky-500 transition px-2 py-1 rounded"
+                    href="#depoimentos">Depoimentos</a></li>
+            <li><a class="inline-block text-black hover:text-sky-500 transition px-2 py-1 rounded" href="#home">Home</a>
+            </li>
+            <li><a class="inline-block text-black hover:text-sky-500 transition px-2 py-1 rounded"
+                    href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <header class="flex flex-col md:flex-row items-center justify-between p-10">
+        <div class="max-w-lg">
+            <h1 class="text-4xl font-bold text-gray-800 mb-4">Tudo para o seu pet em um só lugar</h1>
+            <p class="text-gray-600 mb-6">Produtos de qualidade para cuidar de quem você ama.</p>
+            <button class=" bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition">Ver
+                Produtos</button>
+        </div>
+    </header>
+
+    <<!-- PRODUTOS -->
+        <section id="produtos" class="p-10">
+            <h2 class="text-3xl font-bold text-center mb-8">Produtos</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+
+                <div class="bg-white p-4 rounded-xl shadow-md hover:scale-105 transition text-center">
+                    <img src="img/caminha.jpg" class="rounded-lg mb-4 mx-auto">
+                    <h3 class="font-bold">Caminha</h3>
+                    <p class="text-gray-600">R$ 120</p>
+                    <button class="mt-2 bg-red-500 hover:bg-blue-500 text-white px-4 py-2 rounded transition">
+                        Comprar
+                    </button>
+                </div>
+
+                <div class="bg-white p-4 rounded-xl shadow-md hover:scale-105 transition text-center">
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee"
+                        class="rounded-lg mb-4 mx-auto">
+                    <h3 class="font-bold">Brinquedo</h3>
+                    <p class="text-gray-600">R$ 30</p>
+                    <button class="mt-2 bg-red-500 hover:bg-blue-500 text-white px-4 py-2 rounded transition">
+                        Comprar
+                    </button>
+                </div>
+
+                <div class="bg-white p-4 rounded-xl shadow-md hover:scale-105 transition text-center">
+                    <img src="https://images.unsplash.com/photo-1558944351-c9c6a1f9eebf"
+                        class="rounded-lg mb-4 mx-auto">
+                    <h3 class="font-bold">Coleira</h3>
+                    <p class="text-gray-600">R$ 45</p>
+                    <button class="mt-2 bg-red-500 hover:bg-blue-500 text-white px-4 py-2 rounded transition">
+                        Comprar
+                    </button>
+                </div>
+
+                <div class="bg-white p-4 rounded-xl shadow-md hover:scale-105 transition text-center">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e"
+                        class="rounded-lg mb-4 mx-auto">
+                    <h3 class="font-bold">Ração</h3>
+                    <p class="text-gray-600">R$ 90</p>
+                    <button class="mt-2 bg-red-500 hover:bg-blue-500 text-white px-4 py-2 rounded transition">
+                        Comprar
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="bg-gray-100 py-12 px-6">
+            <h2 class="text-3xl font-bold text-center mb-10">
+                O que nossos clientes dizem
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+                <!-- Comentário 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition">
+                    <div class="flex items-center gap-4 mb-4">
+
+
+                        <div>
+                            <h3 class="font-bold">Ana Souza</h3>
+                            <div class="text-yellow-400">★★★★★</div>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-600">
+                        Atendimento excelente! Meu pet adorou os produtos 😍
+                    </p>
+                </div>
+
+                <!-- Comentário 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div>
+                            <h3 class="font-bold">Carlos Lima</h3>
+                            <div class="text-yellow-400">★★★★☆</div>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-600">
+                        Produtos de ótima qualidade e entrega rápida.
+                    </p>
+                </div>
+
+                <!-- Comentário 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div>
+                            <h3 class="font-bold">Mariana Alves</h3>
+                            <div class="text-yellow-400">★★★★★</div>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-600">
+                        Com certeza vou comprar novamente, recomendo muito!
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <footer class="text-center p-6 bg-white mt-10">
+            <p>© 2026 petLove - Todos os direitos reservados</p>
+        </footer>
+</body>
+
+</html>
